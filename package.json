@@ -1,0 +1,56 @@
+{
+  "name": "fetch-dev-console",
+  "version": "1.0.0",
+  "description": "A sleek React component for capturing, filtering, and copying console output with an elegant hover-to-expand UI. Perfect for debugging, error reporting, and development workflows.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "console",
+    "debugging",
+    "developer-tools",
+    "error-logging",
+    "ui-component",
+    "clipboard",
+    "fetch-console",
+    "dev-tools",
+    "material-ui"
+  ],
+  "author": "Mario Vaccari <mario@mariov96.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mariov96/fetch-dev-console.git"
+  },
+  "homepage": "https://github.com/mariov96/fetch-dev-console#readme",
+  "bugs": {
+    "url": "https://github.com/mariov96/fetch-dev-console/issues"
+  },
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "@mui/material": ">=5.0.0",
+    "@mui/icons-material": ">=5.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-typescript": "^11.0.0",
+    "rollup": "^3.0.0",
+    "rollup-plugin-peer-deps-external": "^2.2.4",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
